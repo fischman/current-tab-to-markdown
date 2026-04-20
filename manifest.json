@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Current Tab to Markdown",
+  "version": "1.0",
+  "description": "Alt+Shift+C copies the current tab as a Markdown link.",
+  "commands": {
+    "copy-tab-as-markdown": {
+      "suggested_key": { "default": "Alt+Shift+C" },
+      "description": "Copy current tab as Markdown link"
+    }
+  },
+  "action": {},
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": ["activeTab"]
+}

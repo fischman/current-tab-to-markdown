@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<style>
+  body {
+    margin: 2;
+    display: flex;
+    align-items: center;
+    background: black;
+    color: lightgreen;
+    font: 20px sans-serif;
+    white-space: nowrap;
+    border: 1px;
+    border-color: red;
+    border-style: dashed;
+  }
+  label { padding: 0 0 0 8px; }
+  input {
+    flex: 1;
+    font: 20px monospace;
+    padding: 8px;
+    border: none;
+    outline: none;
+    background: black;
+    color: white;
+  }
+</style>
+<body>
+  <label>Ctrl/Cmd+C to copy:</label>
+  <input id="md" readonly>
+</body>
+<script src="popup.js"></script>
+</html>
